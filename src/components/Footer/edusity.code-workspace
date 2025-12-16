@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../../.."
+		},
+		{
+			"path": "../../../../empolyee-management"
+		},
+		{
+			"path": "../../../../airpot-management"
+		}
+	],
+	"settings": {}
+}

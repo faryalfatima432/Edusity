@@ -1,0 +1,15 @@
+/* media  */
+@media (max-width: 600px){
+    .foot{
+        display: block;
+        text-align: center;
+
+    }
+    .foot ul li{
+      margin: 10px;
+
+    }
+    .foot ul{
+        margin-top: 10px;
+    }
+}
